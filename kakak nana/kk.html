@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <style>
+        /* CSS UNTUK TAMPILAN LUAR */
+      body {
+    background: linear-gradient(135deg, #ffeef2 0%, #ffc0cb 100%);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Ini untuk geser ke tengah secara horizontal (kiri-kanan) */
+    align-items: center;     /* Ini untuk geser ke tengah secara vertikal (atas-bawah) */
+    min-height: 100vh;       /* Ini penting agar tinggi body setinggi layar HP/Laptop */
+    overflow-x: hidden;      /* Agar tidak ada scroll ke samping yang mengganggu */
+}
+
+        /* CSS UNTUK KARTU PORTOFOLIO UTAMA */
+        .container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            border-radius: 30px; /* Sudut yang sangat tumpul agar lucu */
+            box-shadow: 0 10px 25px rgba(255, 182, 193, 0.4); /* Bayangan warna pink */
+            text-align: center;
+            border: 5px solid #ffc0cb; /* Bingkai tipis warna pink */
+        }
+
+        /* FOTO PROFIL */
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; /* Bulat sempurna */
+            object-fit: cover;
+            border: 5px solid #ff69b4; /* Bingkai luar warna pink tua */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        /* JUDUL (NAMA) */
+        h1 {
+            color: #ff1493; /* Pink tua */
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            font-weight: 700;
+        }
+
+        /* SUBJUDUL (PEKERJAAN/BIO) */
+        p.tagline {
+            color: #ff69b4;
+            font-size: 16px;
+            margin: 0 0 30px 0;
+            background-color: #fff0f5;
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        /* GRUP LINK */
+        .link-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Jarak antar link */
+        }
+
+        /* GAYA UNTUK SETIAP TOMBOL LINK */
+        .portfolio-link {
+            display: block;
+            background-color: #ff69b4; /* Pink cerah */
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            border-radius: 15px; /* Sudut tumpul */
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease; /* Animasi lembut */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* EFEK SAAT KURSOR DI ATAS TOMBOL */
+        .portfolio-link:hover {
+            background-color: #ff1493; /* Warna lebih tua */
+            transform: translateY(-3px); /* Tombol sedikit naik */
+            box-shadow: 0 6px 12px rgba(255, 20, 147, 0.3); /* Bayangan pink */
+        }
+
+        /* KHUSUS UNTUK TOMBOL INSTAGRAM (DENGAN GRADASI) */
+        .ig-link {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+
+        .ig-link:hover {
+            opacity: 0.9;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="c:\Users\DELL\Documents\kakak nana\WhatsApp Image 2026-04-10 at 14.21.13.jpeg" alt="Foto Profil Saya" class="profile-pic">
+
+        <h1>Kirana Muthmainnah</h1>
+        <p class="tagline">✦ data entery dan desain website ✦</p>
+
+        <div class="link-group">
+        
+            <a href="https://wa.me/6285245961657" target="_blank" class="portfolio-link ig-link">
+                ☆*: .｡. o(whatsapp)o .｡.:*☆
+            </a>
+
+            <a href="https://www.instagram.com/kiranamutma?igsh=MXV5bnZ6cGJsZWM2dQ==" target="_blank" class="portfolio-link ig-link">
+                ☆*: .｡. o(instagram)o .｡.:*☆
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
